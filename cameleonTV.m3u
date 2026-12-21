@@ -1,5 +1,4 @@
-#EXTM3U x-tvg-url="https://www.free-epg.de/api/epg/it.xml.gz"
-# Playlist gepflegt von: cameleonm (Stand: 20.12.2026)
+#EXTM3U x-tvg-url="https://www.free-epg.de/api/epg/it.xml.gz,https://www.free-epg.de/api/epg/de.xml.gz"
 #EXTINF:-1 tvg-name="Rai 1" tvg-logo="https://i.imgur.com/CAx7yRm.png" tvg-id="Rai1.it" tvg-chno="1" group-title="🇮🇹 Italia",Rai 1
 https://d3k8wzt41aflvx.cloudfront.net/RAI1/Live.m3u8
 #EXTINF:-1 tvg-name="Rai 1" tvg-logo="https://i.imgur.com/CAx7yRm.png" tvg-id="Rai1.it" tvg-chno="1" group-title="🇮🇹 Italia",Rai 1 Ⓖ
@@ -868,3 +867,75 @@ https://stream.wired-shop.com/hls/yviitv.m3u8
 https://5f22d76e220e1.streamlock.net/zerounotvmusic/zerounotvmusic/playlist.m3u8
 #EXTINF:-1 tvg-name="Zerouno Tv News" tvg-logo="https://i.imgur.com/vxRzyjE.png" group-title="🇮🇹 Italia",Zerouno Tv News
 https://5f22d76e220e1.streamlock.net/01news/01news/playlist.m3u8
+
+# ==========================================
+# GERMANY
+# ==========================================
+#EXTINF:-1 tvg-name="Das Erste HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/ARD_Dachmarke_2014.svg/960px-ARD_Dachmarke_2014.svg.png" tvg-id="DasErste.de@HD" tvg-chno="1" group-title="🇩🇪 Germany",Das Erste HD
+https://daserste-live.ard-mcdn.de/daserste/live/hls/de/master.m3u8
+#EXTINF:-1 tvg-name="ZDF HD" tvg-logo="https://i.imgur.com/rtLb6m9.png" tvg-id="ZDF.de@SD" tvg-chno="2" group-title="🇩🇪 Germany",ZDF HD
+https://zdf-hls-15.akamaized.net/hls/live/2016498/de/high/master.m3u8
+#EXTINF:-1 tvg-name="WDR HD Köln" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/WDR_Fernsehen_Logo_2018.svg/960px-WDR_Fernsehen_Logo_2018.svg.png" tvg-id="WDRFernsehen.de@Koln" tvg-chno="3" group-title="🇩🇪 Germany",WDR HD Köln
+https://wdrlokalzeit.akamaized.net/hls/live/2023550-b/wdrlz_koeln/master.m3u8
+#EXTINF:-1 tvg-name="RTL Television" tvg-logo="https://i.imgur.com/94K94k2.png" tvg-id="RTL.de@SD" tvg-chno="4" group-title="🇩🇪 Germany",RTL Television
+https://dash4.antik.sk/live/test_rtl_ger_tizen/playlist.m3u8
+#EXTINF:-1 tvg-name="VOX" tvg-logo="https://i.imgur.com/QPcmfZb.png" tvg-id="VOX.de@SD" tvg-chno="5" group-title="🇩🇪 Germany",VOX
+https://dash4.antik.sk/live/test_vox_tizen/playlist.m3u8
+#EXTINF:-1 tvg-name="ProSieben" tvg-logo="https://i.imgur.com/zZOk3nh.png" tvg-id="ProSieben.de@SD" tvg-chno="6" group-title="🇩🇪 Germany",ProSieben
+https://dash4.antik.sk/live/test_pro_sieben_tizen/playlist.m3u8
+#EXTINF:-1 tvg-name="kabel eins" tvg-logo="https://i.imgur.com/6pulSHZ.png" tvg-id="kabeleins.de@SD" tvg-chno="7" group-title="🇩🇪 Germany",kabel eins
+https://dash4.antik.sk/live/test_kabel_eins_tizen/playlist.m3u8
+#EXTINF:-1 tvg-name="zdf_neo HD" tvg-logo="https://i.imgur.com/1JIIGgL.png" tvg-id="ZDFneo.de@SD" tvg-chno="8" group-title="🇩🇪 Germany",zdf_neo HD
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/zdfneo/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="RTLZWEI" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/RTLZWEI_Logo_2019.svg/960px-RTLZWEI_Logo_2019.svg.png" tvg-id="RTLZwei.de@SD" tvg-chno="9" group-title="🇩🇪 Germany",RTLZWEI
+https://dash4.antik.sk/live/test_rtl_zwei_tizen/playlist.m3u8
+#EXTINF:-1 tvg-name="RTLup" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/RTLup_Logo_2021.svg/960px-RTLup_Logo_2021.svg.png" tvg-id="RTLup.de@SD" tvg-chno="10" group-title="🇩🇪 Germany",RTLup
+https://wer.hopslan.com/2/index.m3u8
+#EXTINF:-1 tvg-name="SAT.1 Gold" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Sat.1_Gold_Logo_2019.svg/960px-Sat.1_Gold_Logo_2019.svg.png" tvg-id="SAT1Gold.de@SD" tvg-chno="11" group-title="🇩🇪 Germany",SAT.1 Gold
+https://dash4.antik.sk/live/test_sat_eins_gold_tizen/playlist.m3u8
+#EXTINF:-1 tvg-name="NITRO" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Nitro_Logo.svg/960px-Nitro_Logo.svg.png" tvg-id="Nitro.de@SD" tvg-chno="12" group-title="🇩🇪 Germany",NITRO
+https://dash4.antik.sk/live/test_rtl_nitro_tizen/playlist.m3u8
+#EXTINF:-1 tvg-name="ZDFinfo HD" tvg-logo="https://i.imgur.com/vtq1IWp.png" tvg-id="ZDFinfo.de@SD" tvg-chno="13" group-title="🇩🇪 Germany",ZDFinfo HD
+https://zdf-hls-17.akamaized.net/hls/live/2016500/de/high/master.m3u8
+#EXTINF:-1 tvg-name="SUPER RTL" tvg-logo="https://i.imgur.com/KbdK8t9.png" tvg-id="RTLSuper.de@HD" tvg-chno="14" group-title="🇩🇪 Germany",SUPER RTL
+https://wer.hopslan.com/superX/index.m3u8
+#EXTINF:-1 tvg-name="3sat" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/3sat_2019.svg/960px-3sat_2019.svg.png" tvg-id="3sat.de@SD" tvg-chno="15" group-title="🇩🇪 Germany",3sat
+https://zdf-hls-18.akamaized.net/hls/live/2016501/dach/high/master.m3u8
+#EXTINF:-1 tvg-name="arte" tvg-logo="https://i.imgur.com/ecXMjNl.png" tvg-id="arte.de@SD" tvg-chno="16" group-title="🇩🇪 Germany",arte
+https://artesimulcast.akamaized.net/hls/live/2030993/artelive_de/index.m3u8
+#EXTINF:-1 tvg-name="ARD alpha" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/ARD_alpha.svg/960px-ARD_alpha.svg.png" tvg-id="ARDalpha.de@SD" tvg-chno="17" group-title="🇩🇪 Germany",ARD alpha
+https://mcdn.br.de/br/fs/ard_alpha/hls/de/master.m3u8
+#EXTINF:-1 tvg-name="phoenix" tvg-logo="https://i.imgur.com/T1532t9.png" tvg-id="phoenix.de@HD" tvg-chno="18" group-title="🇩🇪 Germany",phoenix
+https://zdf-hls-19.akamaized.net/hls/live/2016502/de/high/master.m3u8
+#EXTINF:-1 tvg-name="tagesschau24" tvg-logo="https://i.imgur.com/LH0Gctv.png" tvg-id="tagesschau24.de@SD" tvg-chno="19" group-title="🇩🇪 Germany",tagesschau24
+https://tagesschau.akamaized.net/hls/live/2020115/tagesschau/tagesschau_1/master.m3u8
+#EXTINF:-1 tvg-name="Kabel Eins Doku" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Kabel_eins_Doku_Logo_2016.svg/960px-Kabel_eins_Doku_Logo_2016.svg.png" tvg-id="kabeleinsDoku.de@SD" tvg-chno="20" group-title="🇩🇪 Germany",Kabel Eins Doku
+https://wer.hopslan.com/dokuX/index.m3u8
+#EXTINF:-1 tvg-name="VOXup" tvg-logo="https://i.imgur.com/tUTspbW.png" tvg-id="Voxup.de@SD" tvg-chno="21" group-title="🇩🇪 Germany",VOXup
+https://wer.hopslan.com/5/index.m3u8
+#EXTINF:-1 tvg-name="sixx" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Sixx_Logo.svg/960px-Sixx_Logo.svg.png" tvg-id="sixx.de@SD" tvg-chno="22" group-title="🇩🇪 Germany",sixx
+https://dash4.antik.sk/live/test_sixx_tizen/playlist.m3u8
+#EXTINF:-1 tvg-name="ProSieben MAXX" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/ProSieben_MAXX_Logo.svg/960px-ProSieben_MAXX_Logo.svg.png" tvg-id="ProSiebenMaxx.de@SD" tvg-chno="23" group-title="🇩🇪 Germany",ProSieben MAXX
+https://wer.hopslan.com/pro7maxxX/index.m3u8
+#EXTINF:-1 tvg-name="TELE 5" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Tele_5_Logo_2021.svg/500px-Tele_5_Logo_2021.svg.png" tvg-id="TELE5.de@SD" tvg-chno="24" group-title="🇩🇪 Germany",TELE 5
+https://wer.hopslan.com/tele5X/index.m3u8
+#EXTINF:-1 tvg-name="ANIXE HD Serie" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Anixe_HD.svg/960px-Anixe_HD.svg.png" tvg-id="AnixeHDSerie.de@SD" tvg-chno="25" group-title="🇩🇪 Germany",ANIXE HD Serie
+https://ma.anixa.tv/clips/stream/anixehd/index.m3u8
+#EXTINF:-1 tvg-name="KiKA" tvg-logo="https://i.imgur.com/vZdNp5S.png" tvg-id="KiKA.de@SD" tvg-chno="26" group-title="🇩🇪 Germany",KiKA
+https://kikageohls.akamaized.net/hls/live/2022693/livetvkika_de/master.m3u8
+#EXTINF:-1 tvg-name="Nickelodeon" tvg-logo="https://i.imgur.com/E84jnP8.png" tvg-id="Nickelodeon.de@SD" tvg-chno="27" group-title="🇩🇪 Germany",Nickelodeon
+https://ma.anixa.tv/clips/stream/nickelodeon/playlist.php
+#EXTINF:-1 tvg-name="Comedy Central" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png" tvg-id="ComedyCentral.de@SD" tvg-chno="28" group-title="🇩🇪 Germany",Comedy Central
+https://ma.anixa.tv/clips/stream/comedy_central/playlist.php
+#EXTINF:-1 tvg-name="Nick/Comedy Central +1" tvg-logo="https://i.imgur.com/08ZUI9k.png" tvg-id="NickComedyCentralPlus1.de@SD" tvg-chno="29" group-title="🇩🇪 Germany",Nick/Comedy Central +1
+http://90.183.52.46:4000/play/a046/index.m3u8
+#EXTINF:-1 tvg-name="n-tv" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/N-tv_logo-september2017.svg/960px-N-tv_logo-september2017.svg.png" tvg-id="ntv.de@SD" tvg-chno="30" group-title="🇩🇪 Germany",n-tv
+https://dash4.antik.sk/live/test_ntv_tizen/playlist.m3u8
+#EXTINF:-1 tvg-name="WELT" tvg-logo="https://i.imgur.com/s4TZoxx.png" tvg-id="WELT.de@SD" tvg-chno="31" group-title="🇩🇪 Germany",WELT
+https://dash4.antik.sk/live/test_welt_tizen/playlist.m3u8
+#EXTINF:-1 tvg-name="DELUXE MUSIC" tvg-logo="https://i.imgur.com/HimuPPb.png" tvg-id="DeluxeMusic.de@SD" tvg-chno="32" group-title="🇩🇪 Germany",DELUXE MUSIC
+https://sdn-global-live-streaming-packager-cache.3qsdn.com/13456/13456_264_live.m3u8
+#EXTINF:-1 tvg-name="MTV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png" tvg-id="MTV.de@SD" tvg-chno="33" group-title="🇩🇪 Germany",MTV
+https://ma.anixa.tv/clips/stream/mtv/playlist.php
+#EXTINF:-1 tvg-name="HGTV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/HGTV_logo.svg/960px-HGTV_logo.svg.png" tvg-id="HGTV.de@SD" tvg-chno="34" group-title="🇩🇪 Germany",HGTV
+http://46.244.99.71:8181/stream/18/index.m3u8
