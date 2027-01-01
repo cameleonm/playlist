@@ -1,4 +1,4 @@
-#EXTM3U x-tvg-url="https://www.free-epg.de/api/epg/it.xml.gz"
+#EXTM3U x-tvg-url="https://www.free-epg.de/api/epg/it.xml.gz,https://www.free-epg.de/api/epg/de.xml.gz"
 # ==========================================
 # 🇮🇹ITALY
 # ==========================================
